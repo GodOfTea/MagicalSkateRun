@@ -1,0 +1,564 @@
+fileFormatVersion: 2
+guid: d8b1e3b6752fe5341ae21cbfdb1d739d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7611038318050256200
+    second: portalset2_0
+  - first:
+      213: 3386258923155342107
+    second: portalset2_1
+  - first:
+      213: -6909583971448832443
+    second: portalset2_2
+  - first:
+      213: 9134507804043845624
+    second: portalset2_3
+  - first:
+      213: 4770477709452857273
+    second: portalset2_4
+  - first:
+      213: 586750066999425323
+    second: portalset2_5
+  - first:
+      213: -985409748992900006
+    second: portalset2_6
+  - first:
+      213: 4877938436512374633
+    second: portalset2_7
+  - first:
+      213: -1011564414078600717
+    second: portalset2_8
+  - first:
+      213: -4913376955505114848
+    second: portalset2_9
+  - first:
+      213: -2398496613387167837
+    second: portalset2_10
+  - first:
+      213: 5687399923393353171
+    second: portalset2_11
+  - first:
+      213: 7256694189898442737
+    second: portalset2_12
+  - first:
+      213: -479253955303861331
+    second: portalset2_13
+  - first:
+      213: -8894762988469855501
+    second: portalset2_14
+  - first:
+      213: 4870918276300270939
+    second: portalset2_15
+  - first:
+      213: -1371567910996749519
+    second: portalset2_16
+  - first:
+      213: -1186655331021475814
+    second: portalset2_17
+  - first:
+      213: -5371911563901606767
+    second: portalset2_18
+  - first:
+      213: -3460219077422251209
+    second: portalset2_19
+  - first:
+      213: 4712827742555006243
+    second: portalset2_20
+  - first:
+      213: -4101928094437977131
+    second: portalset2_21
+  - first:
+      213: -737151425995914198
+    second: portalset2_22
+  - first:
+      213: -7276982505160455935
+    second: portalset2_23
+  - first:
+      213: -1119003007161855848
+    second: portalset2_24
+  - first:
+      213: 4185451041211428884
+    second: portalset2_25
+  - first:
+      213: -1913681545340843331
+    second: portalset2_26
+  - first:
+      213: 3137723428972100533
+    second: portalset2_27
+  - first:
+      213: 7868602428946529015
+    second: portalset2_28
+  - first:
+      213: -4414367420049886219
+    second: portalset2_29
+  - first:
+      213: -5826596109363994796
+    second: portalset2_30
+  - first:
+      213: 7955116915345605012
+    second: portalset2_31
+  - first:
+      213: -1456156629692063944
+    second: portalset2_32
+  - first:
+      213: 7912543568213954210
+    second: portalset2_33
+  - first:
+      213: 3967130820817885295
+    second: portalset2_34
+  - first:
+      213: 169944375350743665
+    second: portalset2_35
+  - first:
+      213: -3557840889600496274
+    second: portalset2_36
+  - first:
+      213: -4875430117957655941
+    second: portalset2_37
+  - first:
+      213: -3381121995586962218
+    second: portalset2_38
+  - first:
+      213: 1168600172779234388
+    second: portalset2_39
+  - first:
+      213: -1888988773232384274
+    second: portalset2_40
+  - first:
+      213: 5576165854895622756
+    second: portalset2_41
+  - first:
+      213: 2807596392493331291
+    second: portalset2_42
+  - first:
+      213: -4362829884229540974
+    second: portalset2_43
+  - first:
+      213: 1893525196798454950
+    second: portalset2_44
+  - first:
+      213: 8177524541346910030
+    second: portalset2_45
+  - first:
+      213: 7304080325461444758
+    second: portalset2_46
+  - first:
+      213: 7285019662650939030
+    second: portalset2_47
+  - first:
+      213: 5068675531395071183
+    second: portalset2_48
+  - first:
+      213: 7217889638575006359
+    second: portalset2_49
+  - first:
+      213: -4943024592325664629
+    second: portalset2_50
+  - first:
+      213: -1502754723386709605
+    second: portalset2_51
+  - first:
+      213: -1211150674134938021
+    second: portalset2_52
+  - first:
+      213: -8563425772415733176
+    second: portalset2_53
+  - first:
+      213: 7133051674677371268
+    second: portalset2_54
+  - first:
+      213: 165805566921088792
+    second: portalset2_55
+  - first:
+      213: -3879308573909873909
+    second: portalset2_56
+  - first:
+      213: 8957570083009740313
+    second: portalset2_57
+  - first:
+      213: 6490291390236025964
+    second: portalset2_58
+  - first:
+      213: 4041998363586805204
+    second: portalset2_59
+  - first:
+      213: -6667480632376281516
+    second: portalset2_60
+  - first:
+      213: 1624140756466723950
+    second: portalset2_61
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 512
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: portal_01
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 1616
+        width: 46
+        height: 259
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf4bd0a334243240800000000000000
+      internalID: 4770477709452857273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portal_12
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 1102
+        width: 170
+        height: 330
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1034ab7347288fe0800000000000000
+      internalID: -1186655331021475814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portal_13
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1104
+        width: 199
+        height: 330
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73387350515daffc0800000000000000
+      internalID: -3460219077422251209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portal_14
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1098
+        width: 225
+        height: 330
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325e89abcd3576140800000000000000
+      internalID: 4712827742555006243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portal_11
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1095
+        width: 60
+        height: 330
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d354dc81260317c0800000000000000
+      internalID: -4101928094437977131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portal_22
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 141
+        width: 169
+        height: 330
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6969b0619c6991560800000000000000
+      internalID: 7285019662650939030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portal_23
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 136
+        width: 217
+        height: 330
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7926c3f52681b2460800000000000000
+      internalID: 7217889638575006359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portal_24
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 140
+        width: 224
+        height: 330
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80a8629259d66bb0800000000000000
+      internalID: -4943024592325664629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: portal_21
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 137
+        width: 60
+        height: 330
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99aeff7a84252be0800000000000000
+      internalID: -1502754723386709605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: afd7340e2da443d49b33f4820d572699
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      portal_01: 4770477709452857273
+      portal_02: 7611038318050256200
+      portal_03: -6909583971448832443
+      portal_04: 9134507804043845624
+      portal_11: -4101928094437977131
+      portal_12: -1186655331021475814
+      portal_13: -3460219077422251209
+      portal_14: 4712827742555006243
+      portal_21: -1502754723386709605
+      portal_22: 7285019662650939030
+      portal_23: 7217889638575006359
+      portal_24: -4943024592325664629
+      portalset2_0: 1767088806
+      portalset2_1: 3386258923155342107
+      portalset2_10: -2398496613387167837
+      portalset2_11: 5687399923393353171
+      portalset2_12: 7256694189898442737
+      portalset2_13: -479253955303861331
+      portalset2_14: -8894762988469855501
+      portalset2_15: 4870918276300270939
+      portalset2_16: -1371567910996749519
+      portalset2_18: -5371911563901606767
+      portalset2_22: -737151425995914198
+      portalset2_23: -7276982505160455935
+      portalset2_24: -1119003007161855848
+      portalset2_25: 4185451041211428884
+      portalset2_26: -1913681545340843331
+      portalset2_27: 3137723428972100533
+      portalset2_28: 7868602428946529015
+      portalset2_29: -4414367420049886219
+      portalset2_30: -5826596109363994796
+      portalset2_31: 7955116915345605012
+      portalset2_32: -1456156629692063944
+      portalset2_33: 7912543568213954210
+      portalset2_34: 3967130820817885295
+      portalset2_35: 169944375350743665
+      portalset2_36: -3557840889600496274
+      portalset2_37: -4875430117957655941
+      portalset2_38: -3381121995586962218
+      portalset2_39: 1168600172779234388
+      portalset2_40: -1888988773232384274
+      portalset2_41: 5576165854895622756
+      portalset2_42: 2807596392493331291
+      portalset2_43: -4362829884229540974
+      portalset2_44: 1893525196798454950
+      portalset2_45: 8177524541346910030
+      portalset2_46: 7304080325461444758
+      portalset2_48: 5068675531395071183
+      portalset2_5: 586750066999425323
+      portalset2_52: -1211150674134938021
+      portalset2_53: -8563425772415733176
+      portalset2_54: 7133051674677371268
+      portalset2_55: 165805566921088792
+      portalset2_56: -3879308573909873909
+      portalset2_57: 8957570083009740313
+      portalset2_58: 6490291390236025964
+      portalset2_59: 4041998363586805204
+      portalset2_6: -985409748992900006
+      portalset2_60: -6667480632376281516
+      portalset2_61: 1624140756466723950
+      portalset2_7: 4877938436512374633
+      portalset2_8: -1011564414078600717
+      portalset2_9: -4913376955505114848
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

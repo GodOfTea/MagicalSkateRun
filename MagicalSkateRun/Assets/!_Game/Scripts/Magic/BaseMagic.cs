@@ -1,29 +1,44 @@
+using System;
+using System.Collections;
 using UnityEngine;
 
 namespace __Game.Scripts.Magic
 {
     public abstract class BaseMagic : MonoBehaviour
     {
+        [SerializeField] private MagicType _magicType;
+        [SerializeField] protected float _cooldownTime;
         
-    }
-    
-    public class WaterMagic : BaseMagic
-    {
+        protected bool _canUse = true;
         
-    }
-    
-    public class FireMagic : BaseMagic
-    {
+        public event Action<MagicState> MagicStateChanged;
+        public event Action<MagicType, float> MagicUsed;
+
+        public MagicType MagicType => _magicType;
         
-    }
-    
-    public class EarthMagic : BaseMagic
-    {
+        public virtual void Init() {}
         
-    }
-    
-    public class AirMagic : BaseMagic
-    {
+        public virtual void Perform()
+        {
+            if (_canUse == false)
+            {
+                return;
+            }
+        }
+
+        protected virtual void SetOnCooldown()
+        {
+            _canUse = false;
+            MagicStateChanged?.Invoke(MagicState.Busy);
+            MagicUsed?.Invoke(_magicType, _cooldownTime);
+            StartCoroutine(Cooldown());
+        }
         
+        private IEnumerator Cooldown()
+        {
+            yield return new WaitForSeconds(_cooldownTime);
+            _canUse = true;
+            MagicStateChanged?.Invoke(MagicState.Free);
+        }
     }
 }

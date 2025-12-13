@@ -38,8 +38,17 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Environment
+    uniqueID: 2425497581
+    locked: 0
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Obstacles
+    uniqueID: 3176138647
+    locked: 0
+  - name: Player
+    uniqueID: 4078129729
     locked: 0
   m_RenderingLayers:
   - Default

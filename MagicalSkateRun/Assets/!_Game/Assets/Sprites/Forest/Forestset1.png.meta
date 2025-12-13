@@ -1,0 +1,2015 @@
+fileFormatVersion: 2
+guid: c8105cb7938684041835c5720476c836
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3886089127717081602
+    second: Forestset1_0
+  - first:
+      213: -867102456866198717
+    second: Forestset1_1
+  - first:
+      213: 1306647024780248515
+    second: Forestset1_2
+  - first:
+      213: -8633751087430288800
+    second: Forestset1_3
+  - first:
+      213: 8901274092023052332
+    second: Forestset1_4
+  - first:
+      213: 609667116066107876
+    second: Forestset1_5
+  - first:
+      213: -227262890815464913
+    second: Forestset1_6
+  - first:
+      213: 756816320355332518
+    second: Forestset1_7
+  - first:
+      213: -3563616704342096185
+    second: Forestset1_8
+  - first:
+      213: -8407524313253974038
+    second: Forestset1_9
+  - first:
+      213: 3809977197271823603
+    second: Forestset1_10
+  - first:
+      213: -7403756789466742476
+    second: Forestset1_11
+  - first:
+      213: -6729197643672821717
+    second: Forestset1_12
+  - first:
+      213: 8898678992308107469
+    second: Forestset1_13
+  - first:
+      213: 203281308051857647
+    second: Forestset1_14
+  - first:
+      213: -1714938478393589326
+    second: Forestset1_15
+  - first:
+      213: 3373415610152781136
+    second: Forestset1_16
+  - first:
+      213: 602270590404739452
+    second: Forestset1_17
+  - first:
+      213: -8833085858825703674
+    second: Forestset1_18
+  - first:
+      213: 2517234648075682848
+    second: Forestset1_19
+  - first:
+      213: -5931091794558159140
+    second: Forestset1_20
+  - first:
+      213: -5333395432537870756
+    second: Forestset1_21
+  - first:
+      213: 793296167950894565
+    second: Forestset1_22
+  - first:
+      213: -7980921589809371069
+    second: Forestset1_23
+  - first:
+      213: -453845220558301372
+    second: Forestset1_24
+  - first:
+      213: 2980469880243442323
+    second: Forestset1_25
+  - first:
+      213: -80591811873587217
+    second: Forestset1_26
+  - first:
+      213: -964074710744119
+    second: Forestset1_27
+  - first:
+      213: -7511324891172622040
+    second: Forestset1_28
+  - first:
+      213: 8563670028326924210
+    second: Forestset1_29
+  - first:
+      213: 1567986495423261506
+    second: Forestset1_30
+  - first:
+      213: -3462049615672295870
+    second: Forestset1_31
+  - first:
+      213: 1193309658843981940
+    second: Forestset1_32
+  - first:
+      213: 2866720125376565681
+    second: Forestset1_33
+  - first:
+      213: -8925693771076316678
+    second: Forestset1_34
+  - first:
+      213: -5996419723772196617
+    second: Forestset1_35
+  - first:
+      213: -1146835298051466592
+    second: Forestset1_36
+  - first:
+      213: -7959858221125074086
+    second: Forestset1_37
+  - first:
+      213: 4831309089494801448
+    second: Forestset1_38
+  - first:
+      213: -3999025942749307759
+    second: Forestset1_39
+  - first:
+      213: -8839833166209702237
+    second: Forestset1_40
+  - first:
+      213: 4721001324617707283
+    second: Forestset1_41
+  - first:
+      213: 2585176472950699097
+    second: Forestset1_42
+  - first:
+      213: 4660623340848091022
+    second: Forestset1_43
+  - first:
+      213: 9122871556333503723
+    second: Forestset1_44
+  - first:
+      213: -5117540355528648154
+    second: Forestset1_45
+  - first:
+      213: -5068172199070523695
+    second: Forestset1_46
+  - first:
+      213: 9212800457648002145
+    second: Forestset1_47
+  - first:
+      213: 6743689238992047395
+    second: Forestset1_48
+  - first:
+      213: 5119242955044434986
+    second: Forestset1_49
+  - first:
+      213: 5640146142983266551
+    second: Forestset1_50
+  - first:
+      213: 7720289329385118439
+    second: Forestset1_51
+  - first:
+      213: 8144469221970432584
+    second: Forestset1_52
+  - first:
+      213: 6094473639883374317
+    second: Forestset1_53
+  - first:
+      213: 8175870708714040400
+    second: Forestset1_54
+  - first:
+      213: -8150736497582989119
+    second: Forestset1_55
+  - first:
+      213: -5365653817153638479
+    second: Forestset1_56
+  - first:
+      213: -2028951541938019857
+    second: Forestset1_57
+  - first:
+      213: 1304487687084560058
+    second: Forestset1_58
+  - first:
+      213: 6821448749405703512
+    second: Forestset1_59
+  - first:
+      213: 3679289428758869140
+    second: Forestset1_60
+  - first:
+      213: -5388727585794050377
+    second: Forestset1_61
+  - first:
+      213: 3375562063192294513
+    second: Forestset1_62
+  - first:
+      213: 2611820856029180788
+    second: Forestset1_63
+  - first:
+      213: 3678175954657610599
+    second: Forestset1_64
+  - first:
+      213: 4717576705627177578
+    second: Forestset1_65
+  - first:
+      213: 8513441764359567061
+    second: Forestset1_66
+  - first:
+      213: 5188990698211305366
+    second: Forestset1_67
+  - first:
+      213: 2403151476349624799
+    second: Forestset1_68
+  - first:
+      213: -5189410256292292868
+    second: Forestset1_69
+  - first:
+      213: 6001572843050530419
+    second: Forestset1_70
+  - first:
+      213: -7770047159900743596
+    second: Forestset1_71
+  - first:
+      213: 3103163391302553560
+    second: Forestset1_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Forestset1_0
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 1148
+        width: 25
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2029517e8792ee530800000000000000
+      internalID: 3886089127717081602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_1
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1148
+        width: 170
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b2f9ad8ee67f3f0800000000000000
+      internalID: -867102456866198717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_2
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1148
+        width: 173
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c509decb84222210800000000000000
+      internalID: 1306647024780248515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_3
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1148
+        width: 81
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a339a2121ce2880800000000000000
+      internalID: -8633751087430288800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_4
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 1148
+        width: 174
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28fb6f20ada78b70800000000000000
+      internalID: 8901274092023052332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_5
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1148
+        width: 174
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e17b5c0309f57800800000000000000
+      internalID: 609667116066107876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_6
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1148
+        width: 36
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ad05ada9998dcf0800000000000000
+      internalID: -227262890815464913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_7
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 1148
+        width: 169
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a17ffefe60c08a00800000000000000
+      internalID: 756816320355332518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_8
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 1148
+        width: 174
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c68a0efc7d7b8ec0800000000000000
+      internalID: -3563616704342096185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_9
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1160
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef690c9e29725b80800000000000000
+      internalID: -8407524313253974038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_10
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1148
+        width: 173
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4b9b52312cfd430800000000000000
+      internalID: 3809977197271823603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_11
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1148
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431c2704d62904990800000000000000
+      internalID: -7403756789466742476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_12
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 1148
+        width: 195
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b206c7955661d92a0800000000000000
+      internalID: -6729197643672821717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_13
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 1148
+        width: 174
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc871c275657e7b70800000000000000
+      internalID: 8898678992308107469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_14
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 1160
+        width: 149
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe068ebc54332d200800000000000000
+      internalID: 203281308051857647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_15
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 1148
+        width: 173
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b183bf3a805338e0800000000000000
+      internalID: -1714938478393589326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_16
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 1148
+        width: 174
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0550ae2df97c0de20800000000000000
+      internalID: 3373415610152781136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_17
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 1148
+        width: 172
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c714db739e1bb5800800000000000000
+      internalID: 602270590404739452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_18
+      rect:
+        serializedVersion: 2
+        x: 2279
+        y: 1148
+        width: 173
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fea2a06339a6580800000000000000
+      internalID: -8833085858825703674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_19
+      rect:
+        serializedVersion: 2
+        x: 2459
+        y: 1148
+        width: 173
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0244bd653930fe220800000000000000
+      internalID: 2517234648075682848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_20
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 967
+        width: 171
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd67027ef6780bda0800000000000000
+      internalID: -5931091794558159140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_21
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 967
+        width: 174
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ea3e49c19fbf5b0800000000000000
+      internalID: -5333395432537870756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_22
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 967
+        width: 173
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5446469aa520b00800000000000000
+      internalID: 793296167950894565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_23
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 967
+        width: 173
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348aa2b49121e3190800000000000000
+      internalID: -7980921589809371069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_24
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 967
+        width: 34
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4471d9d2d2e93b9f0800000000000000
+      internalID: -453845220558301372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_25
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 979
+        width: 148
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39259ab9091cc5920800000000000000
+      internalID: 2980469880243442323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_26
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 967
+        width: 140
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef38719c2ea1eef0800000000000000
+      internalID: -80591811873587217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_27
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 967
+        width: 174
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3445ddd239cfff0800000000000000
+      internalID: -964074710744119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_28
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 979
+        width: 148
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8213b15eec962c790800000000000000
+      internalID: -7511324891172622040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_29
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 967
+        width: 173
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfe51cb48448d670800000000000000
+      internalID: 8563670028326924210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_30
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 967
+        width: 208
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b2058f86b92c510800000000000000
+      internalID: 1567986495423261506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_31
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 979
+        width: 148
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e331f973454ffc0800000000000000
+      internalID: -3462049615672295870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_32
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 1105
+        width: 68
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4782072ffcc7f8010800000000000000
+      internalID: 1193309658843981940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_33
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 979
+        width: 149
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b19887f3c2a8c720800000000000000
+      internalID: 2866720125376565681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_34
+      rect:
+        serializedVersion: 2
+        x: 1587
+        y: 967
+        width: 145
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af154193ec0912480800000000000000
+      internalID: -8925693771076316678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_35
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 967
+        width: 174
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f88968180078cca0800000000000000
+      internalID: -5996419723772196617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_36
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 967
+        width: 183
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa53c36f5f9510f0800000000000000
+      internalID: -1146835298051466592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_37
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 967
+        width: 172
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a530e5bfe17e88190800000000000000
+      internalID: -7959858221125074086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_38
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 979
+        width: 148
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c147ff4024c0340800000000000000
+      internalID: 4831309089494801448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_39
+      rect:
+        serializedVersion: 2
+        x: 2279
+        y: 967
+        width: 173
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c1bd2c71b9088c0800000000000000
+      internalID: -3999025942749307759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_40
+      rect:
+        serializedVersion: 2
+        x: 2459
+        y: 967
+        width: 173
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6aa5e129a925580800000000000000
+      internalID: -8839833166209702237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_41
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 979
+        width: 148
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31facf911bd548140800000000000000
+      internalID: 4721001324617707283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_42
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 967
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9547ce72e4460e320800000000000000
+      internalID: 2585176472950699097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_43
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 967
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f05274c3cdda040800000000000000
+      internalID: 4660623340848091022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_44
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 646
+        width: 117
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be406ce6853fa9e70800000000000000
+      internalID: 9122871556333503723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_45
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 646
+        width: 118
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a1df81928daf8b0800000000000000
+      internalID: -5117540355528648154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_46
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 646
+        width: 129
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de14edbc3c3aa9b0800000000000000
+      internalID: -5068172199070523695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_47
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 646
+        width: 141
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1645aa864317adf70800000000000000
+      internalID: 9212800457648002145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_48
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 646
+        width: 140
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32dcebd12a5669d50800000000000000
+      internalID: 6743689238992047395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_49
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 645
+        width: 154
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24385e38543b0740800000000000000
+      internalID: 5119242955044434986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_50
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 646
+        width: 141
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0aec5c803d54e40800000000000000
+      internalID: 5640146142983266551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_51
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 646
+        width: 153
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea1d31cd3af32b60800000000000000
+      internalID: 7720289329385118439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_52
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 645
+        width: 152
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84256ab2b97f60170800000000000000
+      internalID: 8144469221970432584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_53
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 645
+        width: 95
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deefa3e4c7be39450800000000000000
+      internalID: 6094473639883374317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_54
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 645
+        width: 140
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ceb6a8717867170800000000000000
+      internalID: 8175870708714040400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_55
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 645
+        width: 152
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c021c30754c2ee80800000000000000
+      internalID: -8150736497582989119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_56
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 645
+        width: 117
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfa6d0284e5985b0800000000000000
+      internalID: -5365653817153638479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_57
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 645
+        width: 106
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1ad4c8257b7d3e0800000000000000
+      internalID: -2028951541938019857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_58
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 337
+        width: 152
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abecb82d3a87a1210800000000000000
+      internalID: 1304487687084560058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_59
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 337
+        width: 142
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d0cd9fe77aaae50800000000000000
+      internalID: 6821448749405703512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_60
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 337
+        width: 152
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494b503ed367f0330800000000000000
+      internalID: 3679289428758869140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_61
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 336
+        width: 153
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6b569bfc46735b0800000000000000
+      internalID: -5388727585794050377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_62
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 337
+        width: 164
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1748cdddfc768de20800000000000000
+      internalID: 3375562063192294513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_63
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 337
+        width: 153
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47373940b3d0f3420800000000000000
+      internalID: 2611820856029180788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_64
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 337
+        width: 142
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b00cefa818b0330800000000000000
+      internalID: 3678175954657610599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_65
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 337
+        width: 153
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62c09bd403387140800000000000000
+      internalID: 4717576705627177578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_66
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 336
+        width: 152
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d670a4bd22d52670800000000000000
+      internalID: 8513441764359567061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_67
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 337
+        width: 141
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697e0bd2c8ff20840800000000000000
+      internalID: 5188990698211305366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_68
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 337
+        width: 164
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd166490985b95120800000000000000
+      internalID: 2403151476349624799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_69
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 337
+        width: 152
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6dde7ddd28bf7b0800000000000000
+      internalID: -5189410256292292868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_70
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 337
+        width: 118
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37678abf3bed94350800000000000000
+      internalID: 6001572843050530419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_71
+      rect:
+        serializedVersion: 2
+        x: 2476
+        y: 337
+        width: 129
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458551a864f3b2490800000000000000
+      internalID: -7770047159900743596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forestset1_72
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 118
+        width: 2504
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dfc592c9a6a01b20800000000000000
+      internalID: 3103163391302553560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Forestset1_0: 3886089127717081602
+      Forestset1_1: -867102456866198717
+      Forestset1_10: 3809977197271823603
+      Forestset1_11: -7403756789466742476
+      Forestset1_12: -6729197643672821717
+      Forestset1_13: 8898678992308107469
+      Forestset1_14: 203281308051857647
+      Forestset1_15: -1714938478393589326
+      Forestset1_16: 3373415610152781136
+      Forestset1_17: 602270590404739452
+      Forestset1_18: -8833085858825703674
+      Forestset1_19: 2517234648075682848
+      Forestset1_2: 1306647024780248515
+      Forestset1_20: -5931091794558159140
+      Forestset1_21: -5333395432537870756
+      Forestset1_22: 793296167950894565
+      Forestset1_23: -7980921589809371069
+      Forestset1_24: -453845220558301372
+      Forestset1_25: 2980469880243442323
+      Forestset1_26: -80591811873587217
+      Forestset1_27: -964074710744119
+      Forestset1_28: -7511324891172622040
+      Forestset1_29: 8563670028326924210
+      Forestset1_3: -8633751087430288800
+      Forestset1_30: 1567986495423261506
+      Forestset1_31: -3462049615672295870
+      Forestset1_32: 1193309658843981940
+      Forestset1_33: 2866720125376565681
+      Forestset1_34: -8925693771076316678
+      Forestset1_35: -5996419723772196617
+      Forestset1_36: -1146835298051466592
+      Forestset1_37: -7959858221125074086
+      Forestset1_38: 4831309089494801448
+      Forestset1_39: -3999025942749307759
+      Forestset1_4: 8901274092023052332
+      Forestset1_40: -8839833166209702237
+      Forestset1_41: 4721001324617707283
+      Forestset1_42: 2585176472950699097
+      Forestset1_43: 4660623340848091022
+      Forestset1_44: 9122871556333503723
+      Forestset1_45: -5117540355528648154
+      Forestset1_46: -5068172199070523695
+      Forestset1_47: 9212800457648002145
+      Forestset1_48: 6743689238992047395
+      Forestset1_49: 5119242955044434986
+      Forestset1_5: 609667116066107876
+      Forestset1_50: 5640146142983266551
+      Forestset1_51: 7720289329385118439
+      Forestset1_52: 8144469221970432584
+      Forestset1_53: 6094473639883374317
+      Forestset1_54: 8175870708714040400
+      Forestset1_55: -8150736497582989119
+      Forestset1_56: -5365653817153638479
+      Forestset1_57: -2028951541938019857
+      Forestset1_58: 1304487687084560058
+      Forestset1_59: 6821448749405703512
+      Forestset1_6: -227262890815464913
+      Forestset1_60: 3679289428758869140
+      Forestset1_61: -5388727585794050377
+      Forestset1_62: 3375562063192294513
+      Forestset1_63: 2611820856029180788
+      Forestset1_64: 3678175954657610599
+      Forestset1_65: 4717576705627177578
+      Forestset1_66: 8513441764359567061
+      Forestset1_67: 5188990698211305366
+      Forestset1_68: 2403151476349624799
+      Forestset1_69: -5189410256292292868
+      Forestset1_7: 756816320355332518
+      Forestset1_70: 6001572843050530419
+      Forestset1_71: -7770047159900743596
+      Forestset1_72: 3103163391302553560
+      Forestset1_8: -3563616704342096185
+      Forestset1_9: -8407524313253974038
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

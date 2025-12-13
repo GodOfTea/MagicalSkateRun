@@ -1,0 +1,3549 @@
+fileFormatVersion: 2
+guid: 6684f6a4809f2fc418879f4a863d6e3d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4538408770560698004
+    second: Parkset2_0
+  - first:
+      213: -9045010277976432579
+    second: Parkset2_1
+  - first:
+      213: -1763586700766096367
+    second: Parkset2_2
+  - first:
+      213: -5230066425302933139
+    second: Parkset2_3
+  - first:
+      213: -2757738746897513818
+    second: Parkset2_4
+  - first:
+      213: -7538839937808022779
+    second: Parkset2_5
+  - first:
+      213: -3902929059928467678
+    second: Parkset2_6
+  - first:
+      213: -1217068275648380257
+    second: Parkset2_7
+  - first:
+      213: 7689287132897357327
+    second: Parkset2_8
+  - first:
+      213: -9030467977430421045
+    second: Parkset2_9
+  - first:
+      213: 4367179923761044072
+    second: Parkset2_10
+  - first:
+      213: 3975788119884637277
+    second: Parkset2_11
+  - first:
+      213: 3409941001660121176
+    second: Parkset2_12
+  - first:
+      213: 2593892348162452024
+    second: Parkset2_13
+  - first:
+      213: 3303810142610777829
+    second: Parkset2_14
+  - first:
+      213: -2737146747854690986
+    second: Parkset2_15
+  - first:
+      213: -3087765033841221734
+    second: Parkset2_16
+  - first:
+      213: -4187259391782301396
+    second: Parkset2_17
+  - first:
+      213: 8892587945044573505
+    second: Parkset2_18
+  - first:
+      213: 6998373354867287015
+    second: Parkset2_19
+  - first:
+      213: 3314750945304253398
+    second: Parkset2_20
+  - first:
+      213: -8585799737301200985
+    second: Parkset2_21
+  - first:
+      213: -7228607417466858665
+    second: Parkset2_22
+  - first:
+      213: -4065571826323818461
+    second: Parkset2_23
+  - first:
+      213: -1285484722291498659
+    second: Parkset2_24
+  - first:
+      213: 8843655028735809659
+    second: Parkset2_25
+  - first:
+      213: -3878543005875727338
+    second: Parkset2_26
+  - first:
+      213: 1441245755106981010
+    second: Parkset2_27
+  - first:
+      213: -182037030035400909
+    second: Parkset2_28
+  - first:
+      213: 3153326491562542983
+    second: Parkset2_29
+  - first:
+      213: 4645383243833529659
+    second: Parkset2_30
+  - first:
+      213: -1702705894210587490
+    second: Parkset2_31
+  - first:
+      213: -6752688959196318322
+    second: Parkset2_32
+  - first:
+      213: -4690453212893305463
+    second: Parkset2_33
+  - first:
+      213: -8716634642408614812
+    second: Parkset2_34
+  - first:
+      213: 6960162431604728333
+    second: Parkset2_35
+  - first:
+      213: -3664227649034763864
+    second: Parkset2_36
+  - first:
+      213: 5747372214332979490
+    second: Parkset2_37
+  - first:
+      213: -4475634019384204726
+    second: Parkset2_38
+  - first:
+      213: 3933466948720988589
+    second: Parkset2_39
+  - first:
+      213: 2105857249196794622
+    second: Parkset2_40
+  - first:
+      213: 5754522895999069392
+    second: Parkset2_41
+  - first:
+      213: 7968167222176295231
+    second: Parkset2_42
+  - first:
+      213: 3857991208759469779
+    second: Parkset2_43
+  - first:
+      213: -2880545302666807825
+    second: Parkset2_44
+  - first:
+      213: 8052409720878139829
+    second: Parkset2_45
+  - first:
+      213: -8777816652874925819
+    second: Parkset2_46
+  - first:
+      213: 5734640083414543350
+    second: Parkset2_47
+  - first:
+      213: -656386546857289701
+    second: Parkset2_48
+  - first:
+      213: 3866531195795609815
+    second: Parkset2_49
+  - first:
+      213: 1473013958109517806
+    second: Parkset2_50
+  - first:
+      213: 1798307260687303926
+    second: Parkset2_51
+  - first:
+      213: -9049984080838421064
+    second: Parkset2_52
+  - first:
+      213: 6678645146178792141
+    second: Parkset2_53
+  - first:
+      213: 3632964756202515961
+    second: Parkset2_54
+  - first:
+      213: -9196599355844339908
+    second: Parkset2_55
+  - first:
+      213: 5359194344961640138
+    second: Parkset2_56
+  - first:
+      213: -6332217859505150806
+    second: Parkset2_57
+  - first:
+      213: 5739605435816354798
+    second: Parkset2_58
+  - first:
+      213: -6217570874466498512
+    second: Parkset2_59
+  - first:
+      213: -210266681775144964
+    second: Parkset2_60
+  - first:
+      213: -198449772192315114
+    second: Parkset2_61
+  - first:
+      213: -8901906611495807473
+    second: Parkset2_62
+  - first:
+      213: 7752664721883471610
+    second: Parkset2_63
+  - first:
+      213: 3770151274748622686
+    second: Parkset2_64
+  - first:
+      213: -2485253619267033271
+    second: Parkset2_65
+  - first:
+      213: 8484830591371810813
+    second: Parkset2_66
+  - first:
+      213: -8002045921507916422
+    second: Parkset2_67
+  - first:
+      213: 6724410327932299350
+    second: Parkset2_68
+  - first:
+      213: -2136866295469298854
+    second: Parkset2_69
+  - first:
+      213: 1204864900337653384
+    second: Parkset2_70
+  - first:
+      213: -4618132488079422067
+    second: Parkset2_71
+  - first:
+      213: 6670539955285903277
+    second: Parkset2_72
+  - first:
+      213: 7597788486749801441
+    second: Parkset2_73
+  - first:
+      213: -5606485317004719544
+    second: Parkset2_74
+  - first:
+      213: -1667352514604053589
+    second: Parkset2_75
+  - first:
+      213: -6293977208174850665
+    second: Parkset2_76
+  - first:
+      213: 7969640450538550582
+    second: Parkset2_77
+  - first:
+      213: 4365475249471196526
+    second: Parkset2_78
+  - first:
+      213: -7953871688123810524
+    second: Parkset2_79
+  - first:
+      213: 6645328970167014946
+    second: Parkset2_80
+  - first:
+      213: -490288895363847943
+    second: Parkset2_81
+  - first:
+      213: 2385552468602891900
+    second: Parkset2_82
+  - first:
+      213: 5001557761054805765
+    second: Parkset2_83
+  - first:
+      213: 7519966974607480017
+    second: Parkset2_84
+  - first:
+      213: -5473102486099598474
+    second: Parkset2_85
+  - first:
+      213: 1439385838503225126
+    second: Parkset2_86
+  - first:
+      213: -8005759731209137294
+    second: Parkset2_87
+  - first:
+      213: 6838479039416289142
+    second: Parkset2_88
+  - first:
+      213: -8064789981363618001
+    second: Parkset2_89
+  - first:
+      213: 273616849168111490
+    second: Parkset2_90
+  - first:
+      213: -6239545829829968741
+    second: Parkset2_91
+  - first:
+      213: 5016694768863447398
+    second: Parkset2_92
+  - first:
+      213: 4102205956429526802
+    second: Parkset2_93
+  - first:
+      213: 1324608058425176362
+    second: Parkset2_94
+  - first:
+      213: -9057013402998568991
+    second: Parkset2_95
+  - first:
+      213: 348074417335386255
+    second: Parkset2_96
+  - first:
+      213: -460041138549257270
+    second: Parkset2_97
+  - first:
+      213: -7618212727973160424
+    second: Parkset2_98
+  - first:
+      213: -8448586674891414224
+    second: Parkset2_99
+  - first:
+      213: 8181802065797837401
+    second: Parkset2_100
+  - first:
+      213: -5341059650393787695
+    second: Parkset2_101
+  - first:
+      213: 6895029588569026976
+    second: Parkset2_102
+  - first:
+      213: -7335228754464294086
+    second: Parkset2_103
+  - first:
+      213: -8250642848233060524
+    second: Parkset2_104
+  - first:
+      213: -2749336123298478109
+    second: Parkset2_105
+  - first:
+      213: -7529111880756087844
+    second: Parkset2_106
+  - first:
+      213: 8559439355630252455
+    second: Parkset2_107
+  - first:
+      213: -7101102029228477002
+    second: Parkset2_108
+  - first:
+      213: -172333051454992503
+    second: Parkset2_109
+  - first:
+      213: 8751115738064387203
+    second: Parkset2_110
+  - first:
+      213: -8451246384608514002
+    second: Parkset2_111
+  - first:
+      213: -8438130541150184167
+    second: Parkset2_112
+  - first:
+      213: -7500356126561304088
+    second: Parkset2_113
+  - first:
+      213: -1861843360350424711
+    second: Parkset2_114
+  - first:
+      213: 7510072758098739713
+    second: Parkset2_115
+  - first:
+      213: 957774095226384606
+    second: Parkset2_116
+  - first:
+      213: -1952586041520576040
+    second: Parkset2_117
+  - first:
+      213: 3900742572960187371
+    second: Parkset2_118
+  - first:
+      213: 4785440759758025222
+    second: Parkset2_119
+  - first:
+      213: 1243021588013836331
+    second: Parkset2_120
+  - first:
+      213: -5807673339135581755
+    second: Parkset2_121
+  - first:
+      213: 6163095052490466819
+    second: Parkset2_122
+  - first:
+      213: 1378580747499769469
+    second: Parkset2_123
+  - first:
+      213: 1694829321176419938
+    second: Parkset2_124
+  - first:
+      213: -2723358794512197772
+    second: Parkset2_125
+  - first:
+      213: -8799641908966723747
+    second: Parkset2_126
+  - first:
+      213: 1484994778058141136
+    second: Parkset2_127
+  - first:
+      213: -27011834794692109
+    second: Parkset2_128
+  - first:
+      213: -906235650876941295
+    second: Parkset2_129
+  - first:
+      213: 1648105153101801458
+    second: Parkset2_130
+  - first:
+      213: -442509207853468959
+    second: Parkset2_131
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Parkset2_0
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1288
+        width: 129
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c695639c4455401c0800000000000000
+      internalID: -4538408770560698004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_1
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1288
+        width: 130
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30257f131ba97280800000000000000
+      internalID: -9045010277976432579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_2
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 1288
+        width: 128
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114db325d3b7687e0800000000000000
+      internalID: -1763586700766096367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_3
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 1299
+        width: 107
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d612f18db421b67b0800000000000000
+      internalID: -5230066425302933139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_4
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 1288
+        width: 126
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2c7d7883b8ab9d0800000000000000
+      internalID: -2757738746897513818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_5
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1288
+        width: 124
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503cc60e409a06790800000000000000
+      internalID: -7538839937808022779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_6
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1288
+        width: 124
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2271a67d2b206d9c0800000000000000
+      internalID: -3902929059928467678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_7
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 1288
+        width: 123
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92c4920ada1c1fe0800000000000000
+      internalID: -1217068275648380257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_8
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1288
+        width: 124
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e245468e5d5ba60800000000000000
+      internalID: 7689287132897357327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_9
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 1288
+        width: 124
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc138b158355da280800000000000000
+      internalID: -9030467977430421045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_10
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 1288
+        width: 125
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a9ef990075b9c30800000000000000
+      internalID: 4367179923761044072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_11
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 1342
+        width: 124
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5421fbfa36dc2730800000000000000
+      internalID: 3975788119884637277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_12
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 1288
+        width: 124
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850cdfc364b825f20800000000000000
+      internalID: 3409941001660121176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_13
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 1299
+        width: 103
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83aa3ddf85b5ff320800000000000000
+      internalID: 2593892348162452024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_14
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 1288
+        width: 123
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6e5a302dd79dd20800000000000000
+      internalID: 3303810142610777829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_15
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 1288
+        width: 126
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655610ce883b30ad0800000000000000
+      internalID: -2737146747854690986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_16
+      rect:
+        serializedVersion: 2
+        x: 2168
+        y: 1288
+        width: 127
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f9508bf0e0625d0800000000000000
+      internalID: -3087765033841221734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_17
+      rect:
+        serializedVersion: 2
+        x: 2327
+        y: 1288
+        width: 129
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21d56aa4cdd3e5c0800000000000000
+      internalID: -4187259391782301396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_18
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 1288
+        width: 130
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d7d4efe91d86b70800000000000000
+      internalID: 8892587945044573505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_19
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1121
+        width: 129
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e36c6ebc773f1160800000000000000
+      internalID: 6998373354867287015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_20
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1121
+        width: 130
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d310c52c6c500e20800000000000000
+      internalID: 3314750945304253398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_21
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 1121
+        width: 128
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af0581e0ac19d880800000000000000
+      internalID: -8585799737301200985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_22
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 1121
+        width: 126
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75352254ad3deab90800000000000000
+      internalID: -7228607417466858665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_23
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1121
+        width: 113
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328f12bd6ff2497c0800000000000000
+      internalID: -4065571826323818461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_24
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 1121
+        width: 18
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51af93b47a092ee0800000000000000
+      internalID: -1285484722291498659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_25
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 1121
+        width: 125
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7815e79469faba70800000000000000
+      internalID: 8843655028735809659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_26
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1121
+        width: 126
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61493b08fa5ac2ac0800000000000000
+      internalID: -3878543005875727338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_27
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1151
+        width: 124
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294f033d065500410800000000000000
+      internalID: 1441245755106981010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_28
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 1151
+        width: 124
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337d5c02946497df0800000000000000
+      internalID: -182037030035400909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_29
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 1151
+        width: 125
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7870a6eacbdd2cb20800000000000000
+      internalID: 3153326491562542983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_30
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 1151
+        width: 124
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35df3ea277b77040800000000000000
+      internalID: 4645383243833529659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_31
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 1151
+        width: 124
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e943d92b206ce58e0800000000000000
+      internalID: -1702705894210587490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_32
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 1151
+        width: 125
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85b66c3b21a942a0800000000000000
+      internalID: -6752688959196318322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_33
+      rect:
+        serializedVersion: 2
+        x: 2167
+        y: 1151
+        width: 129
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985a7e967a928eeb0800000000000000
+      internalID: -4690453212893305463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_34
+      rect:
+        serializedVersion: 2
+        x: 2290
+        y: 1162
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464de56b9fa480780800000000000000
+      internalID: -8716634642408614812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_35
+      rect:
+        serializedVersion: 2
+        x: 2327
+        y: 1151
+        width: 129
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02a1d2ead6779060800000000000000
+      internalID: 6960162431604728333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_36
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 1151
+        width: 130
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a14e1bfd5c062dc0800000000000000
+      internalID: -3664227649034763864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_37
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 952
+        width: 129
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229744bf394c2cf40800000000000000
+      internalID: 5747372214332979490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_38
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 952
+        width: 129
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4263f1829a53e1c0800000000000000
+      internalID: -4475634019384204726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_39
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 952
+        width: 128
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da11146795b769630800000000000000
+      internalID: 3933466948720988589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_40
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 952
+        width: 126
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef26e06c202893d10800000000000000
+      internalID: 2105857249196794622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_41
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 952
+        width: 123
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc60ebc51c2cdf40800000000000000
+      internalID: 5754522895999069392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_42
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 952
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39aab41fdd949e60800000000000000
+      internalID: 7968167222176295231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_43
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 952
+        width: 125
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d620b850965a8530800000000000000
+      internalID: 3857991208759469779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_44
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 952
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5ff1b1f4f3608d0800000000000000
+      internalID: -2880545302666807825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_45
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 952
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b908d64af7efbf60800000000000000
+      internalID: 8052409720878139829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_46
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 952
+        width: 125
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509b1e5d24eee2680800000000000000
+      internalID: -8777816652874925819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_47
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 952
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fbe3aeb5c8859f40800000000000000
+      internalID: 5734640083414543350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_48
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 952
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18d93fc9eb04e6f0800000000000000
+      internalID: -656386546857289701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_49
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 952
+        width: 126
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d81d5603ada8a530800000000000000
+      internalID: 3866531195795609815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_50
+      rect:
+        serializedVersion: 2
+        x: 2167
+        y: 952
+        width: 128
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee75f4af362317410800000000000000
+      internalID: 1473013958109517806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_51
+      rect:
+        serializedVersion: 2
+        x: 2327
+        y: 952
+        width: 129
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4c54efceed4f810800000000000000
+      internalID: 1798307260687303926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_52
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 952
+        width: 130
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b59fa66d6ff76280800000000000000
+      internalID: -9049984080838421064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_53
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 785
+        width: 129
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcaafde10605fac50800000000000000
+      internalID: 6678645146178792141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_54
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 785
+        width: 129
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fde6fe8232ea6230800000000000000
+      internalID: 3632964756202515961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_55
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 785
+        width: 128
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37df4d8c9d1f5080800000000000000
+      internalID: -9196599355844339908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_56
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 785
+        width: 126
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac688bdccdeaf5a40800000000000000
+      internalID: 5359194344961640138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_57
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 785
+        width: 123
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4afc308617f18a0800000000000000
+      internalID: -6332217859505150806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_58
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 785
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee32cb0fbbc27af40800000000000000
+      internalID: 5739605435816354798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_59
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 785
+        width: 125
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0380c955b30c6b9a0800000000000000
+      internalID: -6217570874466498512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_60
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 785
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff31b4219bf41df0800000000000000
+      internalID: -210266681775144964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_61
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 785
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61948becbf6fe3df0800000000000000
+      internalID: -198449772192315114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_62
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 785
+        width: 125
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f065716e913167480800000000000000
+      internalID: -8901906611495807473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_63
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 785
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe119a3d7ff69b60800000000000000
+      internalID: 7752664721883471610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_64
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 785
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57b0e8fb94425430800000000000000
+      internalID: 3770151274748622686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_65
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 785
+        width: 127
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947a5de200b928dd0800000000000000
+      internalID: -2485253619267033271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_66
+      rect:
+        serializedVersion: 2
+        x: 2168
+        y: 785
+        width: 127
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df79512e77c20c570800000000000000
+      internalID: 8484830591371810813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_67
+      rect:
+        serializedVersion: 2
+        x: 2327
+        y: 785
+        width: 129
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75482c81a503f090800000000000000
+      internalID: -8002045921507916422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_68
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 785
+        width: 130
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6586f58d097e15d50800000000000000
+      internalID: 6724410327932299350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_69
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 617
+        width: 129
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b2c060d635852e0800000000000000
+      internalID: -2136866295469298854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_70
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 617
+        width: 129
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88656f24e3a88b010800000000000000
+      internalID: 1204864900337653384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_71
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 617
+        width: 128
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8dc55258f819efb0800000000000000
+      internalID: -4618132488079422067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_72
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 617
+        width: 125
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7cdde4fb4829c50800000000000000
+      internalID: 6670539955285903277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_73
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 617
+        width: 123
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb4647bf54c07960800000000000000
+      internalID: 7597788486749801441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_74
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 617
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a8d710f43c132b0800000000000000
+      internalID: -5606485317004719544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_75
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 617
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: babcba3d8bf5cd8e0800000000000000
+      internalID: -1667352514604053589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_76
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 617
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d455a731d47a8a0800000000000000
+      internalID: -6293977208174850665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_77
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 617
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6353fe9c3c9d99e60800000000000000
+      internalID: 7969640450538550582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_78
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 617
+        width: 129
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d8d703c98459c30800000000000000
+      internalID: 4365475249471196526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_79
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 617
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42df75057db2e9190800000000000000
+      internalID: -7953871688123810524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_80
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 617
+        width: 124
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226da6a6d73f83c50800000000000000
+      internalID: 6645328970167014946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_81
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 617
+        width: 127
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f8e48ae8d42239f0800000000000000
+      internalID: -490288895363847943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_82
+      rect:
+        serializedVersion: 2
+        x: 2168
+        y: 617
+        width: 128
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ea12cb45f2b1120800000000000000
+      internalID: 2385552468602891900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_83
+      rect:
+        serializedVersion: 2
+        x: 2327
+        y: 617
+        width: 129
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f0547c84a196540800000000000000
+      internalID: 5001557761054805765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_84
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 617
+        width: 130
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4d524fe1a4c5860800000000000000
+      internalID: 7519966974607480017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_85
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 451
+        width: 83
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673e9b06942ab04b0800000000000000
+      internalID: -5473102486099598474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_86
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 451
+        width: 107
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62766be3bc9b9f310800000000000000
+      internalID: 1439385838503225126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_87
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 451
+        width: 128
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2731728d0f3d5e090800000000000000
+      internalID: -8005759731209137294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_88
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 451
+        width: 108
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677cc5c547827ee50800000000000000
+      internalID: 6838479039416289142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_89
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 451
+        width: 124
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f31b4bd3c141090800000000000000
+      internalID: -8064789981363618001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_90
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 451
+        width: 124
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2871a3b13151cc300800000000000000
+      internalID: 273616849168111490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_91
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 451
+        width: 101
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cf635502ea869a0800000000000000
+      internalID: -6239545829829968741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_92
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 451
+        width: 106
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6698aac0051ee9540800000000000000
+      internalID: 5016694768863447398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_93
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 451
+        width: 106
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217397c3596fde830800000000000000
+      internalID: 4102205956429526802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_94
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 451
+        width: 255
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a217d05d204f16210800000000000000
+      internalID: 1324608058425176362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_95
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 451
+        width: 60
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7815ccb460f4280800000000000000
+      internalID: -9057013402998568991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_96
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 451
+        width: 181
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f804da0a6db94d400800000000000000
+      internalID: 348074417335386255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_97
+      rect:
+        serializedVersion: 2
+        x: 2327
+        y: 451
+        width: 129
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb84ba950b9d99f0800000000000000
+      internalID: -460041138549257270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_98
+      rect:
+        serializedVersion: 2
+        x: 2493
+        y: 451
+        width: 118
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81adccd03eba64690800000000000000
+      internalID: -7618212727973160424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_99
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 119
+        width: 128
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035aff48e2790ca80800000000000000
+      internalID: -8448586674891414224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_100
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 308
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952ff6a31a99b8170800000000000000
+      internalID: 8181802065797837401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_101
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 119
+        width: 117
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d23b1ecb8eb0e5b0800000000000000
+      internalID: -5341059650393787695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_102
+      rect:
+        serializedVersion: 2
+        x: 2052
+        y: 337
+        width: 32
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1f67e11e010bf50800000000000000
+      internalID: 6895029588569026976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_103
+      rect:
+        serializedVersion: 2
+        x: 2167
+        y: 119
+        width: 56
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3bbcefbf48043a90800000000000000
+      internalID: -7335228754464294086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_104
+      rect:
+        serializedVersion: 2
+        x: 2178
+        y: 130
+        width: 106
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45783761b04df7d80800000000000000
+      internalID: -8250642848233060524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_105
+      rect:
+        serializedVersion: 2
+        x: 2222
+        y: 119
+        width: 73
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e705aacc5568d9d0800000000000000
+      internalID: -2749336123298478109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_106
+      rect:
+        serializedVersion: 2
+        x: 2327
+        y: 119
+        width: 129
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd33c59a2a8338790800000000000000
+      internalID: -7529111880756087844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_107
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 119
+        width: 130
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1f6dc7ebc39c670800000000000000
+      internalID: 8559439355630252455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_108
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 119
+        width: 123
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5f702e351d37d90800000000000000
+      internalID: -7101102029228477002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_109
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 119
+        width: 90
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f47f4b000cb9df0800000000000000
+      internalID: -172333051454992503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_110
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 234
+        width: 72
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c78abf565327970800000000000000
+      internalID: 8751115738064387203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_111
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 119
+        width: 108
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20fa18903427ba80800000000000000
+      internalID: -8451246384608514002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_112
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 131
+        width: 98
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d5e5edafcb5ea80800000000000000
+      internalID: -8438130541150184167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_113
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 119
+        width: 124
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1836b67d169e790800000000000000
+      internalID: -7500356126561304088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_114
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 119
+        width: 123
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971b4e604576926e0800000000000000
+      internalID: -1861843360350424711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_115
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 275
+        width: 107
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10240d72263293860800000000000000
+      internalID: 7510072758098739713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_116
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 119
+        width: 124
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed03a011772ba4d00800000000000000
+      internalID: 957774095226384606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_117
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 131
+        width: 117
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9a7c9275507e4e0800000000000000
+      internalID: -1952586041520576040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_118
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 222
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3098df3b8322630800000000000000
+      internalID: 3900742572960187371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_119
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 119
+        width: 59
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6027d03440d496240800000000000000
+      internalID: 4785440759758025222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_120
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 119
+        width: 117
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28e4b96c89104110800000000000000
+      internalID: 1243021588013836331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_121
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 119
+        width: 117
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c121515edff66fa0800000000000000
+      internalID: -5807673339135581755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_122
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 119
+        width: 122
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30669a8fb46b78550800000000000000
+      internalID: 6163095052490466819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_123
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 131
+        width: 104
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e8ae4c2e3b12310800000000000000
+      internalID: 1378580747499769469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_124
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 222
+        width: 6
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e03abb94e358710800000000000000
+      internalID: 1694829321176419938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_125
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 119
+        width: 7
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4771a29fa9fa43ad0800000000000000
+      internalID: -2723358794512197772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_126
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 119
+        width: 84
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fe5696e4461e580800000000000000
+      internalID: -8799641908966723747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_127
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 119
+        width: 121
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd277ff1e2cb9410800000000000000
+      internalID: 1484994778058141136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_128
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 131
+        width: 100
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1b45e11e800aff0800000000000000
+      internalID: -27011834794692109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_129
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 119
+        width: 123
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c5faa1a776c63f0800000000000000
+      internalID: -906235650876941295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_130
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 121
+        width: 111
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7af1b97ee3fd610800000000000000
+      internalID: 1648105153101801458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parkset2_131
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 119
+        width: 123
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2fd005834ebd9f0800000000000000
+      internalID: -442509207853468959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Parkset2_0: -4538408770560698004
+      Parkset2_1: -9045010277976432579
+      Parkset2_10: 4367179923761044072
+      Parkset2_100: 8181802065797837401
+      Parkset2_101: -5341059650393787695
+      Parkset2_102: 6895029588569026976
+      Parkset2_103: -7335228754464294086
+      Parkset2_104: -8250642848233060524
+      Parkset2_105: -2749336123298478109
+      Parkset2_106: -7529111880756087844
+      Parkset2_107: 8559439355630252455
+      Parkset2_108: -7101102029228477002
+      Parkset2_109: -172333051454992503
+      Parkset2_11: 3975788119884637277
+      Parkset2_110: 8751115738064387203
+      Parkset2_111: -8451246384608514002
+      Parkset2_112: -8438130541150184167
+      Parkset2_113: -7500356126561304088
+      Parkset2_114: -1861843360350424711
+      Parkset2_115: 7510072758098739713
+      Parkset2_116: 957774095226384606
+      Parkset2_117: -1952586041520576040
+      Parkset2_118: 3900742572960187371
+      Parkset2_119: 4785440759758025222
+      Parkset2_12: 3409941001660121176
+      Parkset2_120: 1243021588013836331
+      Parkset2_121: -5807673339135581755
+      Parkset2_122: 6163095052490466819
+      Parkset2_123: 1378580747499769469
+      Parkset2_124: 1694829321176419938
+      Parkset2_125: -2723358794512197772
+      Parkset2_126: -8799641908966723747
+      Parkset2_127: 1484994778058141136
+      Parkset2_128: -27011834794692109
+      Parkset2_129: -906235650876941295
+      Parkset2_13: 2593892348162452024
+      Parkset2_130: 1648105153101801458
+      Parkset2_131: -442509207853468959
+      Parkset2_14: 3303810142610777829
+      Parkset2_15: -2737146747854690986
+      Parkset2_16: -3087765033841221734
+      Parkset2_17: -4187259391782301396
+      Parkset2_18: 8892587945044573505
+      Parkset2_19: 6998373354867287015
+      Parkset2_2: -1763586700766096367
+      Parkset2_20: 3314750945304253398
+      Parkset2_21: -8585799737301200985
+      Parkset2_22: -7228607417466858665
+      Parkset2_23: -4065571826323818461
+      Parkset2_24: -1285484722291498659
+      Parkset2_25: 8843655028735809659
+      Parkset2_26: -3878543005875727338
+      Parkset2_27: 1441245755106981010
+      Parkset2_28: -182037030035400909
+      Parkset2_29: 3153326491562542983
+      Parkset2_3: -5230066425302933139
+      Parkset2_30: 4645383243833529659
+      Parkset2_31: -1702705894210587490
+      Parkset2_32: -6752688959196318322
+      Parkset2_33: -4690453212893305463
+      Parkset2_34: -8716634642408614812
+      Parkset2_35: 6960162431604728333
+      Parkset2_36: -3664227649034763864
+      Parkset2_37: 5747372214332979490
+      Parkset2_38: -4475634019384204726
+      Parkset2_39: 3933466948720988589
+      Parkset2_4: -2757738746897513818
+      Parkset2_40: 2105857249196794622
+      Parkset2_41: 5754522895999069392
+      Parkset2_42: 7968167222176295231
+      Parkset2_43: 3857991208759469779
+      Parkset2_44: -2880545302666807825
+      Parkset2_45: 8052409720878139829
+      Parkset2_46: -8777816652874925819
+      Parkset2_47: 5734640083414543350
+      Parkset2_48: -656386546857289701
+      Parkset2_49: 3866531195795609815
+      Parkset2_5: -7538839937808022779
+      Parkset2_50: 1473013958109517806
+      Parkset2_51: 1798307260687303926
+      Parkset2_52: -9049984080838421064
+      Parkset2_53: 6678645146178792141
+      Parkset2_54: 3632964756202515961
+      Parkset2_55: -9196599355844339908
+      Parkset2_56: 5359194344961640138
+      Parkset2_57: -6332217859505150806
+      Parkset2_58: 5739605435816354798
+      Parkset2_59: -6217570874466498512
+      Parkset2_6: -3902929059928467678
+      Parkset2_60: -210266681775144964
+      Parkset2_61: -198449772192315114
+      Parkset2_62: -8901906611495807473
+      Parkset2_63: 7752664721883471610
+      Parkset2_64: 3770151274748622686
+      Parkset2_65: -2485253619267033271
+      Parkset2_66: 8484830591371810813
+      Parkset2_67: -8002045921507916422
+      Parkset2_68: 6724410327932299350
+      Parkset2_69: -2136866295469298854
+      Parkset2_7: -1217068275648380257
+      Parkset2_70: 1204864900337653384
+      Parkset2_71: -4618132488079422067
+      Parkset2_72: 6670539955285903277
+      Parkset2_73: 7597788486749801441
+      Parkset2_74: -5606485317004719544
+      Parkset2_75: -1667352514604053589
+      Parkset2_76: -6293977208174850665
+      Parkset2_77: 7969640450538550582
+      Parkset2_78: 4365475249471196526
+      Parkset2_79: -7953871688123810524
+      Parkset2_8: 7689287132897357327
+      Parkset2_80: 6645328970167014946
+      Parkset2_81: -490288895363847943
+      Parkset2_82: 2385552468602891900
+      Parkset2_83: 5001557761054805765
+      Parkset2_84: 7519966974607480017
+      Parkset2_85: -5473102486099598474
+      Parkset2_86: 1439385838503225126
+      Parkset2_87: -8005759731209137294
+      Parkset2_88: 6838479039416289142
+      Parkset2_89: -8064789981363618001
+      Parkset2_9: -9030467977430421045
+      Parkset2_90: 273616849168111490
+      Parkset2_91: -6239545829829968741
+      Parkset2_92: 5016694768863447398
+      Parkset2_93: 4102205956429526802
+      Parkset2_94: 1324608058425176362
+      Parkset2_95: -9057013402998568991
+      Parkset2_96: 348074417335386255
+      Parkset2_97: -460041138549257270
+      Parkset2_98: -7618212727973160424
+      Parkset2_99: -8448586674891414224
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

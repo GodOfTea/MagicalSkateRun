@@ -1,4 +1,5 @@
 using __Game.Scripts.Magic;
+using UI;
 using UnityEngine;
 
 namespace __Game.Scripts
@@ -12,7 +13,6 @@ namespace __Game.Scripts
         private void Awake()
         {
             InputHandler.Enable();
-            Player.SetInput(InputHandler);
             MagicController.SetInput(InputHandler);
         }
     }

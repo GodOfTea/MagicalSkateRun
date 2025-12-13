@@ -1,26 +1,36 @@
+using __Game.Scripts.Magic;
 using UnityEngine;
 
 public abstract class Obstacle : MonoBehaviour
 {
-    
-}
+    [SerializeField] private MagicType _obstacleType;
 
-public class WaterObstacle : Obstacle
-{
-    
-}
+    protected Rigidbody2D _rigidbody;
+    protected bool _isTriggered;
 
-public class EarthObstacle : Obstacle
-{
-    
-}
+    public MagicType ObstacleType => _obstacleType;
 
-public class FireObstacle : Obstacle
-{
-    
-}
+    private void Start()
+    {
+        _isTriggered = false;
+    }
 
-public class AirObstacle : Obstacle
-{
-    
+    protected virtual void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.TryGetComponent(out Player player))
+        {
+            player.TakeDamage();
+            _isTriggered = true;
+        }
+    }
+
+    public virtual void Hide()
+    {
+        
+    }
+
+    public void Remove()
+    {
+        Destroy(gameObject);
+    }
 }
